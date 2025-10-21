@@ -1,0 +1,115 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  color: white;
+  margin: 20px 0;
+}
+
+header h1 {
+  font-size: 2.2em;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.quote {
+  font-style: italic;
+  font-size: 1em;
+  color: #f4f4f4;
+}
+
+.container, .home-container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+input[type="text"] {
+  width: 90%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+.btn {
+  text-decoration: none;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+.highlight {
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  color: white;
+}
+
+.secondary {
+  background: linear-gradient(45deg, #2193b0, #6dd5ed);
+  color: white;
+}
+
+.danger {
+  background: #ff4d4d;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.task-item {
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-item.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.btn.small {
+  padding: 6px 10px;
+  font-size: 0.9em;
+}
+
+.undo {
+  background: #ffc107;
+  color: white;
+}
+
+.complete {
+  background: #4caf50;
+  color: white;
+}

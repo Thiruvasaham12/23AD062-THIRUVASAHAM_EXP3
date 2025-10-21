@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Task - TaskMaster</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>➕ Add Your Task</h1>
+    <p class="quote">"Your goals won’t work unless you do."</p>
+  </header>
+
+  <main class="container">
+    <input type="text" id="taskInput" placeholder="Enter your task here..." />
+    <div class="button-group">
+      <button id="addBtn" class="btn highlight">Add Task</button>
+      <a href="saved.html" class="btn secondary">View Saved Tasks</a>
+      <button id="clearBtn" class="btn danger">Clear Input</button>
+    </div>
+  </main>
+
+  <script>
+    const taskInput = document.getElementById("taskInput");
+    const addBtn = document.getElementById("addBtn");
+    const clearBtn = document.getElementById("clearBtn");
+
+    addBtn.addEventListener("click", () => {
+      const task = taskInput.value.trim();
+      if (task === "") {
+        alert("Please enter a task!");
+        return;
+      }
+      let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+      tasks.push({ text: task, completed: false });
+      localStorage.setItem("tasks", JSON.stringify(tasks));
+      alert("Task added successfully!");
+      taskInput.value = "";
+    });
+
+    clearBtn.addEventListener("click", () => {
+      taskInput.value = "";
+    });
+  </script>
+</body>
+</html>
